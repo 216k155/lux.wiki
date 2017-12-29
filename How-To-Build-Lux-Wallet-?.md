@@ -10,7 +10,7 @@
 
 +Linux64: aarch64-linux-gnu
 
-###To build for arch/OS:
+### To build for arch/OS:
  
    cd depends
 
