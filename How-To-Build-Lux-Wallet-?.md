@@ -10,7 +10,7 @@
 
 +Linux64: aarch64-linux-gnu
 
-#To build for arch/OS:
+###To build for arch/OS:
  
    cd depends
 
@@ -26,7 +26,7 @@
 
 ------------------------------------
 
-A prefix will be generated that's suitable for plugging into Bitcoin's configure. In the above example, a dir named x86_64-w64-mingw32 will be created. To use it for Lux:
+### A prefix will be generated that's suitable for plugging into Bitcoin's configure. In the above example, a dir named x86_64-w64-mingw32 will be created. To use it for Lux:
 
 ./configure --prefix=`pwd`/depends/x86_64-w64-mingw32
 
@@ -54,7 +54,7 @@ Ubuntu Xenial 16.04 and Windows Subsystem for Linux
     
 Once the tool chain is installed the build steps are common:
 
-Note that for WSL the Lux Core source path MUST be somewhere in the default mount file system, for example /usr/src/lux, AND not under /mnt/d/. If this is not the case the dependency autoconf scripts will fail. This means you cannot use a directory that located directly on the host Windows file system to perform the build.
+### Note that for WSL the Lux Core source path MUST be somewhere in the default mount file system, for example /usr/src/lux, AND not under /mnt/d/. If this is not the case the dependency autoconf scripts will fail. This means you cannot use a directory that located directly on the host Windows file system to perform the build.
 
 The next three steps are an example of how to acquire the source in an appropriate way.
 
