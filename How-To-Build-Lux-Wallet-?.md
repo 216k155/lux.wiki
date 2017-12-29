@@ -1,9 +1,13 @@
 ### Common host-platform-triplets for cross compilation are:
 
 +Win32: i686-w64-mingw32
+
 +Win64: x86_64-w64-mingw32
+
 +MacOSX: x86_64-apple-darwin11
+
 +Linux32: arm-linux-gnueabihf
+
 +Linux64: aarch64-linux-gnu
 
 To build for arch/OS:
