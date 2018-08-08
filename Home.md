@@ -1,0 +1,1 @@
+https://github.com/LUX-Core/lux/wiki
