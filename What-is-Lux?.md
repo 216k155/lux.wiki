@@ -1,3 +1,5 @@
+_**Outdated Original Content - Please move to https://github.com/LUX-Core/lux/wiki**_
+
 Features
 =============
 
