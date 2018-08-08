@@ -1,3 +1,5 @@
+_**Outdated Original Content - Please move to [https://github.com/LUX-Core/lux/wiki](https://github.com/LUX-Core/lux/wiki/How-To-Build-Lux-Wallet-%3F)**_
+
 ### Common host-platform-triplets for cross compilation are:
 
 +Win32: i686-w64-mingw32
